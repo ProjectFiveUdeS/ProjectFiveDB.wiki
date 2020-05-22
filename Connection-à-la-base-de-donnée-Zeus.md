@@ -1,5 +1,3 @@
-# Procédure de connection à la base de donnée stockée sur Zeus
-
 1. Se connecter au VPN avec votre identifiant, tel qu'expliqué dans `~/Desktop/setup/readme.txt`
 1. Démarrer le container `Docker`, tel qu'expliqué dans `~/Desktop/setup/readme.txt`
 1. Se connecter à `pgAdmin4`
